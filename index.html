@@ -1,1 +1,36 @@
+<!DOCTYPE html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1.0">
+    <title>Интерактивное объявление</title>
+    <link rel="stylesheet" href="stylesheet.css">
+  </head>
+<body>
+  <!-- Область ввода текста и ссылки на картинку --->
+   <div class="input-section">
+             <label for="background-word">Введите слово для фона:</label>
+        <Input type="text" id=background-word" placeholder="Например, «лето»">
 
+     <br><br>
+
+     <label for="image-url">Введите ссылку для вашего изображения:</label>
+     <input type="url" id="image-url" placeholder="https://example.com/image.jpg">
+
+     <button onclick="updateBackground()">Применить</button>
+
+   </div>
+
+
+  <!-- Область отображения объявления --->
+
+    <div class="banner" id="banner">
+        <div class="ad-text">
+            Ограниченное предложение! Скидка на весь ассортимент 20%!
+        </div>
+    </div>
+
+  
+  <script scr="script.js" > </script>
+</body>
+</html>
